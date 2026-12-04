@@ -10,6 +10,7 @@ Data set Source: <a href="https://github.com/jeromyanglim/spss-research-methods-
 3. Process & Methodology
 1. Data Preparation & Cleaning (All Tools)
 **How many missing values exist per variable, and what proportion of cases are affected?
+
 *(Click the image below to zoom in and view the full-size table)*
 <img width="294" height="2303" alt="image" src="https://github.com/user-attachments/assets/46d667f5-0792-4fb2-a85c-baa6f2efb567" />
 
@@ -28,3 +29,16 @@ Data set Source: <a href="https://github.com/jeromyanglim/spss-research-methods-
 
 ** Education Distribution
 <img width="914" height="416" alt="image" src="https://github.com/user-attachments/assets/52fb312c-7939-44a7-83c0-966c82db3ca1" />
+
+
+4.Reliability & Validity
+
+|      Reliability Statistics    	|                      	|
+|----------------------------------	|----------------------	|
+|    Cronbach's Alpha          	    |      N of Items    	|
+|    0.698                      	|      25            	|
+
+
+Cronbach Value Table
+(https://github.com/user-attachments/files/35890521/table.csv)
+
