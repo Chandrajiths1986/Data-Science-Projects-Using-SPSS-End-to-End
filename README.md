@@ -14,10 +14,10 @@ Data set Source: <a href="https://github.com/jeromyanglim/spss-research-methods-
 <img width="3969" height="138" alt="Summary of Valid and Missing Data" src="https://github.com/user-attachments/assets/7ba69c14-df48-42db-9ec2-f7cc0467c83a" />
 
 **What is the distribution of age, gender, and education?
-                          |        age     	    |    gender    	    |    education    	    |
-	  |-------------------	|----------------	    |------------------	|---------------------	|
-   	|    Valid      	    |    2800    	        |     2800      	  |     2577         	    |
-    |    Missing    	    |      0       	      |      0            |     223          	    |
+                            |        age     	    |    gender    	      |    education    	    |
+	  |-------------------	|----------------	    |------------------	  |---------------------	|
+   	  |    Valid      	    |    2800    	        |     2800      	  |     2577         	    |
+      |    Missing    	    |      0       	        |      0              |      223          	    |
 
 ** Age Distribution
 <img width="975" height="365" alt="image" src="https://github.com/user-attachments/assets/4ab7e80b-c690-407c-b313-9136088d5ce3" />
