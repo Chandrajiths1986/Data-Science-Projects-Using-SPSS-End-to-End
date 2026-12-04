@@ -11,7 +11,8 @@ Data set Source: <a href="https://github.com/jeromyanglim/spss-research-methods-
 1. Data Preparation & Cleaning (All Tools)
 **How many missing values exist per variable, and what proportion of cases are affected?
 *(Click the image below to zoom in and view the full-size table)*
-<img width="3969" height="138" alt="Summary of Valid and Missing Data" src="https://github.com/user-attachments/assets/7ba69c14-df48-42db-9ec2-f7cc0467c83a" />
+<img width="294" height="2303" alt="image" src="https://github.com/user-attachments/assets/46d667f5-0792-4fb2-a85c-baa6f2efb567" />
+
 
 **What is the distribution of age, gender, and education?
                             |        age     	    |    gender    	      |    education    	    |
