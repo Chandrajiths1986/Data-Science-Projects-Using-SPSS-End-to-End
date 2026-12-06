@@ -39,5 +39,26 @@ Cronbach's Alpha	N of Items
 
 <img width="288" height="155" alt="image" src="https://github.com/user-attachments/assets/56ed2be4-1d32-4e27-99d7-0cf3bf5f458b" />
 
+5.Normality
 
+"All items demonstrated acceptable univariate normality, with skewness values ranging from −1.24 to 0.84 and kurtosis values ranging from −1.23 to 1.18, falling well within the recommended thresholds of ±2 and ±7, respectively"
+
+<img width="975" height="1342" alt="image" src="https://github.com/user-attachments/assets/33d6e9ca-7edb-4376-bacb-bd7d2623ade7" />
+
+
+6.Linearity / homoscedasticity
+
+7.Independent t-test
+
+8.Mann–Whitney U Test
+
+9.One-way ANOVA
+
+10.Kruskal–Wallis
+
+11.MANOVA
+
+12.Welch ANOVA
+
+13.Post-hoc 
 
