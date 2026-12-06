@@ -32,11 +32,12 @@ Data set Source: <a href="https://github.com/jeromyanglim/spss-research-methods-
 
 
 4.Reliability & Validity
-Reliability Statistics	
+** Reliability Statistics	
 
 Cronbach's Alpha	N of Items
      0.525	           25
-<a href="URL">Link Text</a> instead.
+
+<img width="288" height="155" alt="image" src="https://github.com/user-attachments/assets/56ed2be4-1d32-4e27-99d7-0cf3bf5f458b" />
 
 
 
