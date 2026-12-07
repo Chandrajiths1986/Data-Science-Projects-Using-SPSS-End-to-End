@@ -50,7 +50,21 @@ Cronbach's Alpha	N of Items
 
 Linearity
 <img width="513" height="572" alt="image" src="https://github.com/user-attachments/assets/c1f4040c-0b8d-4a96-a4b3-7deca5c2df57" />
-	
+
+<img width="1042" height="197" alt="image" src="https://github.com/user-attachments/assets/d5461f08-800f-4ccf-8928-0d39c675ff65" />
+
+<img width="534" height="206" alt="image" src="https://github.com/user-attachments/assets/1fe07d3d-69aa-42ce-be79-f2c4055e84f1" />
+
+<img width="920" height="397" alt="image" src="https://github.com/user-attachments/assets/b97c4b93-68d2-4acf-84f3-fd0d2e147ddd" />
+
+<img width="920" height="397" alt="image" src="https://github.com/user-attachments/assets/21225d18-aff9-4ee9-88f0-5e0593318ade" />
+
+<img width="874" height="516" alt="image" src="https://github.com/user-attachments/assets/8dad758d-a270-4953-b7ba-c1564757fa59" />
+
+
+
+
+
 
 7.Independent t-test
 
