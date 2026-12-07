@@ -61,9 +61,7 @@ Linearity
 
 <img width="874" height="516" alt="image" src="https://github.com/user-attachments/assets/8dad758d-a270-4953-b7ba-c1564757fa59" />
 
-
-
-
+Homoscedasticity
 
 
 7.Independent t-test
