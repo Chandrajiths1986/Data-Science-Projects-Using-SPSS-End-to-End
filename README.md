@@ -48,6 +48,10 @@ Cronbach's Alpha	N of Items
 
 6.Linearity / homoscedasticity
 
+Linearity
+<img width="513" height="572" alt="image" src="https://github.com/user-attachments/assets/c1f4040c-0b8d-4a96-a4b3-7deca5c2df57" />
+	
+
 7.Independent t-test
 
 8.Mann–Whitney U Test
